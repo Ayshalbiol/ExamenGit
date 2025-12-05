@@ -1,0 +1,45 @@
+import java.util.Scanner;
+
+public class MenuGeometria {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int opcion;
+
+        do {
+            System.out.println("=== MENÚ DE GEOMETRÍA ===");
+            System.out.println("1. Área de triángulo");
+            System.out.println("2. Área de círculo");
+            System.out.println("3. Área de cono");
+            System.out.println("4. Área de cilindro");
+            System.out.println("5. Volumen de esfera");
+            System.out.println("6. Salir");
+            System.out.print("Ingrese su opción: ");
+            opcion = sc.nextInt();
+
+            switch(opcion) {
+                case 1:
+                    System.out.print("Ingrese la base del triángulo: ");
+                    double base = sc.nextDouble();
+                    System.out.print("Ingrese la altura del triángulo: ");
+                    double altura = sc.nextDouble();
+                    double areaTriangulo = (base * altura) / 2;
+                    System.out.println("Área del triángulo: " + areaTriangulo);
+                    break;
+                case 2:
+                    
+                    break;
+                case 3:
+                   
+                    break;
+                case 4:
+                    
+                    break;
+                default:
+                    System.out.println("Opción no válida. Intente de nuevo.");
+            }
+            System.out.println();
+        } while(opcion != 6);
+
+        sc.close();
+    }
+}
