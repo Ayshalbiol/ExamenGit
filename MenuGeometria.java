@@ -16,7 +16,7 @@ public class MenuGeometria {
             System.out.print("Ingrese su opción: ");
             opcion = sc.nextInt();
 
-            switch(opcion) {
+            switch (opcion) {
                 case 1:
                     System.out.print("Ingrese la base del triángulo: ");
                     double base = sc.nextDouble();
@@ -26,19 +26,22 @@ public class MenuGeometria {
                     System.out.println("Área del triángulo: " + areaTriangulo);
                     break;
                 case 2:
-                    
+                    System.out.print("Ingrese el radio del círculo: ");
+                    double radioCirculo = sc.nextDouble();
+                    double areaCirculo = Math.PI * Math.pow(radioCirculo, 2);
+                    System.out.println("Área del círculo: " + areaCirculo);
                     break;
                 case 3:
-                   
+
                     break;
                 case 4:
-                    
+
                     break;
                 default:
                     System.out.println("Opción no válida. Intente de nuevo.");
             }
             System.out.println();
-        } while(opcion != 6);
+        } while (opcion != 6);
 
         sc.close();
     }
