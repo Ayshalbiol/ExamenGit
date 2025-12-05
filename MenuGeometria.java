@@ -32,7 +32,13 @@ public class MenuGeometria {
                     System.out.println("Área del círculo: " + areaCirculo);
                     break;
                 case 3:
-
+                    System.out.print("Ingrese el radio del cono: ");
+                    double radioCono = sc.nextDouble();
+                    System.out.print("Ingrese la altura del cono: ");
+                    double alturaCono = sc.nextDouble();
+                    double generatriz = Math.sqrt(Math.pow(radioCono, 2) + Math.pow(alturaCono, 2));
+                    double areaCono = Math.PI * radioCono * (radioCono + generatriz);
+                    System.out.println("Área del cono: " + areaCono);
                     break;
                 case 4:
 
