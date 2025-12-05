@@ -41,7 +41,12 @@ public class MenuGeometria {
                     System.out.println("Área del cono: " + areaCono);
                     break;
                 case 4:
-
+                    System.out.print("Ingrese el radio del cilindro: ");
+                    double radioCilindro = sc.nextDouble();
+                    System.out.print("Ingrese la altura del cilindro: ");
+                    double alturaCilindro = sc.nextDouble();
+                    double areaCilindro = 2 * Math.PI * radioCilindro * (radioCilindro + alturaCilindro);
+                    System.out.println("Área del cilindro: " + areaCilindro);
                     break;
                 default:
                     System.out.println("Opción no válida. Intente de nuevo.");
